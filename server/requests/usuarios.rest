@@ -1,7 +1,7 @@
 # REST Client - Usuarios
 # Extensión: REST Client (humaoa.rest-client)
 # Para ejecutar: Ctrl+Alt+R o haga clic en "Send Request"
-@baseUrl = http://localhost:8080
+@baseUrl = http://localhost:3001
 @contentType = application/json
 
 # ============================================
@@ -17,7 +17,7 @@ Content-Type: {{contentType}}
 # USUARIOS - GET BY ID
 # Obtener un usuario por ID
 # ============================================
-GET {{baseUrl}}/usuarios/1
+GET {{baseUrl}}/usuarios/2
 Content-Type: {{contentType}}
 
 ###
