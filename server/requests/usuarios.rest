@@ -1,0 +1,66 @@
+# REST Client - Usuarios
+# Extensión: REST Client (humaoa.rest-client)
+# Para ejecutar: Ctrl+Alt+R o haga clic en "Send Request"
+@baseUrl = http://localhost:8080
+@contentType = application/json
+
+# ============================================
+# USUARIOS - GET ALL
+# Obtener todos los usuarios
+# ============================================
+GET {{baseUrl}}/usuarios
+Content-Type: {{contentType}}
+
+###
+
+# ============================================
+# USUARIOS - GET BY ID
+# Obtener un usuario por ID
+# ============================================
+GET {{baseUrl}}/usuarios/1
+Content-Type: {{contentType}}
+
+###
+
+# ============================================
+# USUARIOS - CREATE
+# Crear un nuevo usuario
+# ============================================
+POST {{baseUrl}}/usuarios
+Content-Type: {{contentType}}
+
+{
+    "nombre": "Pedro Martinez",
+    "correo": "pedro.martinez@correo.com",
+    "contraseña": "password000",
+    "telefono": "3001234567",
+    "activo": true,
+    "eliminado": false
+}
+
+###
+
+# ============================================
+# USUARIOS - UPDATE
+# Actualizar un usuario existente
+# ============================================
+PUT {{baseUrl}}/usuarios/1
+Content-Type: {{contentType}}
+
+{
+    "nombre": "Juan Actualizado",
+    "correo": "juan.actualizado@correo.com",
+    "contraseña": "newpassword123",
+    "telefono": "9998887777",
+    "activo": true,
+    "eliminado": false
+}
+
+###
+
+# ============================================
+# USUARIOS - DELETE
+# Eliminar un usuario
+# ============================================
+DELETE {{baseUrl}}/usuarios/1
+Content-Type: {{contentType}}

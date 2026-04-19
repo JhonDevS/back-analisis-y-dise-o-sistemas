@@ -1,0 +1,17 @@
+exports.up = `
+CREATE TABLE IF NOT EXISTS usuarios (
+  id INT NOT NULL AUTO_INCREMENT,
+  nombre VARCHAR(100) NOT NULL,
+  correo VARCHAR(100) NOT NULL,
+  contraseña VARCHAR(100) NOT NULL,
+  telefono VARCHAR(100) NOT NULL,
+  fecha_registro TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP,
+  activo TINYINT(1) DEFAULT NULL,
+  eliminado TINYINT(1) DEFAULT NULL,
+  PRIMARY KEY (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+`;
+
+exports.down = `
+DROP TABLE IF EXISTS usuarios;
+`;
